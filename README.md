@@ -1,6 +1,6 @@
 # Finiteness of planar Coulomb equilibria for charges of either sign
 
-Paper: *Finiteness of planar Coulomb equilibria for charges of either sign* (link to be added).
+Paper: *Finiteness of planar Coulomb equilibria for charges of either sign* ([doi:10.5281/zenodo.24700004](https://doi.org/10.5281/zenodo.24700004)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 
