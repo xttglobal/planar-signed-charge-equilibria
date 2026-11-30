@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "Finiteness of planar Coulomb equilibria for charges of either sign: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/planar-signed-charge-equilibria"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-01
+keywords:
+  - "Coulomb field"
+  - "point charges of either sign"
+  - "equilibria"
+  - "inverse distances"
+  - "valuations"
+  - "restricted N-body problem"
